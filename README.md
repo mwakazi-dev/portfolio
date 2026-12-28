@@ -3,7 +3,7 @@
 A voxel night desk in Nairobi fills the screen. Hover over an object (tap it on a phone) to see where it
 leads, and click it to open that page in a pixel-art panel over the scene.
 
-Built on [Takuya Matsuyama's website](https://www.craftz.dog/). I replaced the scene and content with my own Nairobi desk diorama, built with a team of AI agents that I orchestrated and reviewed.:
+Built on [Takuya Matsuyama's website](https://www.craftz.dog/). I replaced the scene and content with my own Nairobi desk diorama, built with a team of AI agents that I orchestrated and reviewed.
 
 ## Stack
 
